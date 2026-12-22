@@ -1,6 +1,6 @@
 <div align="center">
 <a href="https://github.com/junksidetm/junksidetm.github.io">
-  <img src="https://raw.githubusercontent.com/junksidetm/assests/7cd03c3e4d09135b4c02926792d684ae80678741/Images/Codeium/Codeium%20Banner/SVG/Codeium%20-%20Banner%20Transparent%20White.svg" width="600"></a><br>
+  <img src="https://raw.githubusercontent.com/mrdarksidetm/assests/7cd03c3e4d09135b4c02926792d684ae80678741/Images/Codeium/Codeium%20Banner/SVG/Codeium%20-%20Banner%20Transparent%20White.svg" width="600"></a><br>
 <br><br>
 <sub>
 <p>This repository is a part of `"Codeium"`. A part of Darkside Studio.
@@ -42,7 +42,7 @@ A brand we made to list all our projects under one name. I am a solo developer w
 - 🎨 **Design Source of Truth:** Rigorous **Material 3 Expressive** implementation (layered glassmorphism, dynamic palettes, organic Canvas animations).
 - 🛠️ **Privileged Systems:** Android rootless binder IPC via Shizuku & Shevery ([`Battery Mode Checker`](https://github.com/junksidetm/Android-Battery-Unrestricted-Checker)).
 - 💬 **Ask Me About:** Jetpack Compose, Kotlin Coroutines & Flow, Room SQLite, Flutter/Isar, Next.js, and Windows 11 PowerShell debloating.
-- 🌐 **Master Atelier Hub:** Explore all active applications at [junksidetm.github.io](https://junksidetm.github.io/).
+- 🌐 **Master Atelier Hub:** Explore all active applications at [mrdarksidetm.github.io](https://junksidetm.github.io/).
 
 ---
 
@@ -52,12 +52,12 @@ A brand we made to list all our projects under one name. I am a solo developer w
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/junksidetm">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=junksidetm&show_icons=true&theme=radical&bg_color=121212&title_color=269bff&text_color=ffffff&icon_color=269bff&border_color=262626&hide_border=false" alt="junksidetm GitHub Stats" />
+        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=mrdarksidetm&show_icons=true&theme=radical&bg_color=121212&title_color=269bff&text_color=ffffff&icon_color=269bff&border_color=262626&hide_border=false" alt="mrdarksidetm GitHub Stats" />
       </a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/junksidetm">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=junksidetm&layout=compact&theme=radical&bg_color=121212&title_color=269bff&text_color=ffffff&border_color=262626&hide_border=false" alt="Top Languages" />
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdarksidetm&layout=compact&theme=radical&bg_color=121212&title_color=269bff&text_color=ffffff&border_color=262626&hide_border=false" alt="Top Languages" />
       </a>
     </td>
   </tr>
@@ -65,7 +65,7 @@ A brand we made to list all our projects under one name. I am a solo developer w
 
 <p align="center">
   <a href="https://github.com/junksidetm">
-    <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=junksidetm&theme=radical&background=121212&border=262626&stroke=262626&ring=269bff&fire=269bff&currStreakLabel=269bff" alt="Contribution Streak" />
+    <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=mrdarksidetm&theme=radical&background=121212&border=262626&stroke=262626&ring=269bff&fire=269bff&currStreakLabel=269bff" alt="Contribution Streak" />
   </a>
 </p>
 
@@ -112,21 +112,21 @@ A brand we made to list all our projects under one name. I am a solo developer w
 ### 🐍 Contribution Graph Matrix
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junksidetm/junksidetm/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/junksidetm/junksidetm/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/junksidetm/junksidetm/output/github-contribution-grid-snake-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrdarksidetm/mrdarksidetm/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrdarksidetm/mrdarksidetm/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/mrdarksidetm/mrdarksidetm/output/github-contribution-grid-snake-dark.svg" width="100%">
 </picture>
 
 ---
 
 ## 🌐 Source Mirrors
 
-- **Main (GitHub)**: [github.com/junksidetm/junksidetm](https://github.com/junksidetm/junksidetm)
+- **Main (GitHub)**: [github.com/mrdarksidetm/mrdarksidetm](https://github.com/junksidetm/junksidetm)
 - **Mirror (Codeberg)**: [codeberg.org/mrdarksidetm/.profile](https://codeberg.org/mrdarksidetm/.profile)
 - **Mirror (GitLab)**: [gitlab.com/mrdarksidetm/mrdarksidetm](https://gitlab.com/mrdarksidetm/mrdarksidetm)
 
 ---
 
 <p align="center">
-  <i>Crafted with precision by <a href="https://github.com/junksidetm">@junksidetm</a> • Licensed under Apache 2.0 & MIT</i>
+  <i>Crafted with precision by <a href="https://github.com/junksidetm">@mrdarksidetm</a> • Licensed under Apache 2.0 & MIT</i>
 </p>
